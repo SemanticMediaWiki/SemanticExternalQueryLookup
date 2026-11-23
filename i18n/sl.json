@@ -7,5 +7,7 @@
 	"seql-desc": "Omogoča integracijo zadetkov poizvedbe iz oddaljenega [https://semantic-mediawiki.org Semantičnega MediaWikija] v lokalni viki",
 	"seql-name": "Iskanje semantičnih zunanjih poizvedb",
 	"seql-interwiki-prefix-is-missing": "Izbranemu viru »$1« manjka ustrezajoča interviki prepona.",
-	"seql-debug-query-not-supported": "Prikaz zadetkov za poizvedbo za odpravljanje napak pri uporabi zunanjega vira podatkov ni podprt."
+	"seql-debug-query-not-supported": "Prikaz zadetkov za poizvedbo za odpravljanje napak pri uporabi zunanjega vira podatkov ni podprt.",
+	"seql-http-request-failed": "Zahtevek zunanjemu repozitoriju, ki ga je izbral vir »$1«, ni uspel ali pa nanj ni bilo mogoče odgovoriti z uporabnim odgovorom.",
+	"seql-http-response-invalid": "Odgovora iz zunanjega repozitorija, ki ga je izbral vir »$1«, ni bilo mogoče dekodirati."
 }

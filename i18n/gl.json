@@ -8,5 +8,7 @@
 	"seql-desc": "Permite integrar resultados de consultas remotas a [https://semantic-mediawiki.org Semantic MediaWiki] nun wiki local",
 	"seql-name": "Busca de consultas externas e semánticas",
 	"seql-interwiki-prefix-is-missing": "Á fonte seleccionada «$1» fáltalle un prefixo interwiki coincidente.",
-	"seql-debug-query-not-supported": "Non se admite a visualización de resultados dunha consulta de depuración cando se usa unha fonte de consulta externa."
+	"seql-debug-query-not-supported": "Non se admite a visualización de resultados dunha consulta de depuración cando se usa unha fonte de consulta externa.",
+	"seql-http-request-failed": "A solicitude ao repositorio externo, seleccionada pola fonte «$1», fallou ou non se puido responder cunha resposta utilizable.",
+	"seql-http-response-invalid": "Non se puido descodificar a resposta do repositorio externo, seleccionada pola fonte «$1»."
 }

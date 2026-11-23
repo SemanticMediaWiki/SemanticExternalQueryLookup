@@ -4,11 +4,14 @@
 			"Addonian1123",
 			"Assoc",
 			"Deathkon",
-			"Kly"
+			"Kly",
+			"LowensteinYang"
 		]
 	},
 	"seql-desc": "允許將來自遠程[https://semantic-mediawiki.org Semantic MediaWiki]的查詢結果一體化到一個本地wiki",
 	"seql-name": "語意外部查詢查找",
 	"seql-interwiki-prefix-is-missing": "所選的「$1」來源遺失匹配的跨 wiki 字首。",
-	"seql-debug-query-not-supported": "當使用外部査詢來源時，不支持用于調試査詢的結果顯示。"
+	"seql-debug-query-not-supported": "當使用外部査詢來源時，不支持用于調試査詢的結果顯示。",
+	"seql-http-request-failed": "由來源「$1」所選定的對外部儲存庫的請求失敗、或無法獲得可用的回應。",
+	"seql-http-response-invalid": "無法解碼由「$1」來源選取的外部儲存庫所傳回的回應。"
 }

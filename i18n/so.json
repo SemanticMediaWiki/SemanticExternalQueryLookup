@@ -1,0 +1,9 @@
+{
+	"@metadata": {
+		"authors": [
+			"AhmedG612"
+		]
+	},
+	"seql-http-request-failed": "Codsigii loo diray kaydka dibadda, ee uu doortay isha \"$1\", wuu fashilmay ama lagama helin jawaab la isticmaali karo.",
+	"seql-http-response-invalid": "Jawaabta ka timid kaydka dibadda, ee uu doortay isha \"$1\", lama kood-furi karin."
+}

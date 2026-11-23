@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"GuoPC",
 			"LittlePaw365",
 			"Liuxinyu970226",
 			"Shizhao"
@@ -9,5 +10,7 @@
 	"seql-desc": "允许集成来自远程[https://semantic-mediawiki.org 语义MediaWiki]的查询结果到本地wiki内",
 	"seql-name": "语义外部查询查找",
 	"seql-interwiki-prefix-is-missing": "选择的“$1”来源缺少匹配的跨wiki前缀。",
-	"seql-debug-query-not-supported": "使用外部查询来源时，不支持显示调试查询的结果。"
+	"seql-debug-query-not-supported": "使用外部查询来源时，不支持显示调试查询的结果。",
+	"seql-http-request-failed": "对由来源“$1”选择的外部存储库的请求失败，或者无法获得可用的响应。",
+	"seql-http-response-invalid": "无法解码由来源“$1”选择的外部存储库返回的响应。"
 }
