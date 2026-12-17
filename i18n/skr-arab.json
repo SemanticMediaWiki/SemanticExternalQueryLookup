@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"seql-desc": "دور دے [https://semantic-mediawiki.org Semantic MediaWiki] توں سوال نتیجے مقامی وکی وچ شامل کرݨ ݙیندے",
+	"seql-name": "Semantic External Query Lookup",
+	"seql-interwiki-prefix-is-missing": "چݨے \"$1\" ماخذ وچ ملدا جلدا انٹرویکی اڳواڑ غائب ہے۔",
+	"seql-debug-query-not-supported": "ٻاہرلا سوال ماخذ ورتیندے ویلے ڈی بگ سوال کیتے نتیجے ݙکھاوݨا معاون کائنی۔",
+	"seql-http-request-failed": "ٻاہرلے ذخیرے ݙو درخواست، جیہڑی \"$1\" ماخذ چݨی، ناکام تھئی یا قابل ورت جواب نال کائنی ݙتی ونڄ سڳی۔",
+	"seql-http-response-invalid": "ٻاہرلے ذخیرے دا جواب، جیہڑا \"$1\" ماخذ چݨیا، ڈی کوڈ کائنی تھی سڳیا۔"
+}
